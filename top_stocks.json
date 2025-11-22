@@ -1,0 +1,97 @@
+[
+    {
+        "ticker": "ADANIPORTS.NS",
+        "total_score": 190,
+        "tech_score": 100,
+        "fund_score": 90,
+        "tech_details": {
+            "RSI": 61.46313887644176,
+            "MACD": "Bullish",
+            "Trend_Short": "Bullish",
+            "Trend_Long": "Bullish"
+        },
+        "fund_details": {
+            "PE": 26.740152,
+            "PB": 4.7664146,
+            "ROE": 0.18591999,
+            "ProfitMargin": 0.34416
+        },
+        "rationale": "Strong Momentum, Bullish MACD Crossover, Long-term Uptrend, Attractive Valuation (P/E: 26.7), High ROE (18.6%)"
+    },
+    {
+        "ticker": "HDFCBANK.NS",
+        "total_score": 185,
+        "tech_score": 100,
+        "fund_score": 85,
+        "tech_details": {
+            "RSI": 54.090885130804935,
+            "MACD": "Bullish",
+            "Trend_Short": "Bullish",
+            "Trend_Long": "Bullish"
+        },
+        "fund_details": {
+            "PE": 22.833448,
+            "PB": 2.818721,
+            "ROE": 0.108430006,
+            "ProfitMargin": 0.26962999
+        },
+        "rationale": "Strong Momentum, Bullish MACD Crossover, Long-term Uptrend, Attractive Valuation (P/E: 22.8)"
+    },
+    {
+        "ticker": "ICICIBANK.NS",
+        "total_score": 175,
+        "tech_score": 75,
+        "fund_score": 100,
+        "tech_details": {
+            "RSI": 58.29145288285012,
+            "MACD": "Bullish",
+            "Trend_Short": "Bearish",
+            "Trend_Long": "Bullish"
+        },
+        "fund_details": {
+            "PE": 18.51927,
+            "PB": 2.9160013,
+            "ROE": 0.17599002,
+            "ProfitMargin": 0.27915
+        },
+        "rationale": "Strong Momentum, Bullish MACD Crossover, Long-term Uptrend, Attractive Valuation (P/E: 18.5), High ROE (17.6%)"
+    },
+    {
+        "ticker": "HEROMOTOCO.NS",
+        "total_score": 170,
+        "tech_score": 80,
+        "fund_score": 90,
+        "tech_details": {
+            "RSI": 72.40212663122281,
+            "MACD": "Bullish",
+            "Trend_Short": "Bullish",
+            "Trend_Long": "Bullish"
+        },
+        "fund_details": {
+            "PE": 22.727274,
+            "PB": 5.7183332,
+            "ROE": 0.26332,
+            "ProfitMargin": 0.12526
+        },
+        "rationale": "Bullish MACD Crossover, Long-term Uptrend, Attractive Valuation (P/E: 22.7), High ROE (26.3%)"
+    },
+    {
+        "ticker": "SBIN.NS",
+        "total_score": 170,
+        "tech_score": 70,
+        "fund_score": 100,
+        "tech_details": {
+            "RSI": 66.24112284006785,
+            "MACD": "Bearish",
+            "Trend_Short": "Bullish",
+            "Trend_Long": "Bullish"
+        },
+        "fund_details": {
+            "PE": 10.822298,
+            "PB": 1.5769377,
+            "ROE": 0.15675999,
+            "ProfitMargin": 0.22619
+        },
+        "rationale": "Strong Momentum, Long-term Uptrend, Attractive Valuation (P/E: 10.8), High ROE (15.7%)"
+    }
+]
